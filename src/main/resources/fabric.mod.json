@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "missioncontrol",
+  "version": "${version}",
+  "name": "Mission Control",
+  "description": "Search every setting and see your whole keyboard.",
+  "environment": "client",
+  "icon": "assets/missioncontrol/icon.png",
+  "entrypoints": {
+    "client": ["dev.missioncontrol.MissionControl"],
+    "modmenu": ["dev.missioncontrol.ModMenuCompat"]
+  },
+  "mixins": ["missioncontrol.mixins.json"],
+  "depends": { "fabricloader": ">=0.19.5", "minecraft": "~26.3", "java": ">=25", "fabric-api": "*" }
+}
